@@ -1,0 +1,223 @@
+Main FAQs
+
+What programming languages and frameworks does the platform cover?
+Our Web3 Developer Career Path begins with JavaScript and progresses into Solidity, TypeScript, smart contract development, and full-stack frameworks like Hardhat, Foundry, and Next.js.
+We also offer an AI + Blockchain Path tailored for developers exploring intelligent contract automation and blockchain-integrated AI systems.
+
+Does the platform offer project-based learning where I can build real-world projects?
+Yes. All our courses are built around real-world blockchain use cases. Whether it's building a decentralized exchange or launching an NFT collection, we believe in learning by doing.
+
+What is the format of the courses?
+Our lessons use interactive scrims. A scrim is a hybrid between a video player and a code editor. When you pause the video, you can edit and interact with the code from the demo. It’s a truly immersive way to learn Web3 development.
+
+Does the platform offer live classes or is it self-paced?
+All of our content is streamed on demand and completely self-paced. However, we host weekly Discord Townhalls, and Bootcamp students can join live sessions at scheduled times.
+
+What kind of support is available (forums, mentorship, etc.)?
+Is there a community of learners where I can collaborate and network?
+Yes! Our vibrant Discord community is the heart of our platform. It’s the best place to connect with fellow crypto learners, get quick help, and even find co-founders for your next project. We actively moderate it to ensure it's welcoming for all.
+
+Does the platform offer certificates or credentials upon completion of a course or program?
+Yes! Every graduate of our core paths receives a blockchain-verified certificate.
+
+What is the cost of the courses or subscription, and are there any discounts or scholarships available?
+We use purchasing power parity, so check our site for your local price. If the cost is a barrier, email us at support@web3learners.io — we’ll do our best to help you out.
+
+Can I access the platform and its resources offline?
+Currently, our platform is online-only to ensure up-to-date content and real-time syncing.
+
+What are the technical requirements to use the platform (system requirements, internet speed, etc.)?
+Our platform is lightweight. You’ll likely be able to use it on most devices, including low-spec laptops and mobile internet.
+
+Does the platform offer career assistance or job placement services?
+Yes. Our Web3 Career Track includes resume and GitHub reviews, personal portfolio feedback, and regular sessions with blockchain recruiters and developers working at leading dApps, DAOs, and protocols.
+
+How frequently is the content updated to keep up with the latest industry trends and technologies?
+We continuously improve our curriculum to stay aligned with the rapidly evolving Web3 space.
+
+Trial Period
+Does the platform offer a trial period or a money-back guarantee to test out the platform before committing?
+You can access the first scrims of every course for free. Subscriptions are billed monthly with no minimum term—cancel anytime.
+
+Web3 Bootcamp – Onboarding Resources
+We recommend starting your Bootcamp journey with a call with a mentor who can walk you through the curriculum, answer questions, and help you onboard effectively.
+
+Below are helpful links and details to set you up for success as a Bootcamp student. If there’s anything you’d like added, reach out to us on Discord. We're excited to build the future of Web3 with you!
+
+Bootcamp Curriculum
+The Bootcamp follows our Web3 Developer Career Path. You can access all lessons and projects directly on our platform.
+
+Study Groups
+Your Discord Study Group is your learning tribe. Think of it as a safe space for support, discussion, and accountability.
+Introduce yourself, share your goals, and don’t be shy to post daily!
+
+Common posts in study groups:
+
+Weekly learning commitments (“This week I will...”)
+
+Daily check-ins (“Today I will...”)
+
+Sharing highlights or key takeaways
+
+Project wins or roadblocks
+
+Code review feedback summaries
+
+Virtual Meetups
+You’ll have access to weekly calls hosted by mentors. These check-ins offer structure, accountability, and a sense of community.
+
+Weekly call schedule:
+
+Mondays - 4pm CET / 10am EST / 7am PST
+
+Mondays - 8pm CET / 2pm EST / 11am PST
+
+Saturdays - 5pm CEST / 11am EST / 8am PST
+
+Events appear on your dashboard under the “Bootcamp” section. Just click the link to join the Zoom call in your local time.
+
+Coding Workshops
+Join our #student-sessions Discord voice channel during scheduled mentor hours. These 1-hour blocks offer topic-specific help or open Q&A.
+You can also hop in any time for informal chats with peers or mentors.
+
+Code Reviews
+When you complete a Solo Project, submit it via the /review command on Discord. One of our vetted mentors will provide a scrim-based review within 24 hours.
+
+To request a follow-up review, just continue the conversation in your review thread.
+
+Getting Help
+Post any coding questions in #code-help with as much detail as possible and a link to your scrim or project.
+For deeper help, you can also request a 1-on-1 screen share session with a mentor via our booking form.
+
+Resources
+Bootcamp FAQs
+What is a Solo Project?
+A Solo Project is a hands-on milestone assignment you’ll complete during your Bootcamp journey. There are 13+ such projects, and we’re adding more regularly.
+
+Where can I find Bootcamp-exclusive Solo Projects?
+Check the pinned messages in your #study-group channel.
+
+Can I attend multiple weekly sessions?
+Absolutely. Attend as many as you like to deepen your connections.
+
+Are these Zoom/Discord sessions mandatory?
+Nope. But they’re highly recommended to get the most out of your Bootcamp.
+
+Are sessions recorded?
+Guest sessions are usually recorded, but not the full group calls.
+
+Guest Q&A Recordings (Sample)
+08/08/22 – Myles Young: Smart Contract Engineer at Polygon
+
+08/15/22 – Cameron Blackwood: Founder, Web3 Career Coach
+
+08/22/22 – Nadia Zhuk: dApp Engineer, Community Mentor
+
+09/06/22 – Per (CEO, Web3Learners)
+
+09/19/22 – Giovanna Moeller: Full Stack dApp Developer, Mentor
+
+10/03/22 – Bob Ziroll: Instructor, Solidity & React Integration
+
+06/05/23 – Hussien Khayoon: Staff Dev at Ethereum Foundation
+
+07/03/23 – James Tsetsekas: Fullstack Developer, NFT Builder
+
+The Web3 Developer Career Path
+This path will equip you with the skills and mindset to become a hireable blockchain developer.
+It includes 70+ hours of interactive tutorials, coding challenges, and dApp projects.
+
+Your Program
+Module 1 – Get Started
+Meet your mentors, explore the learning platform, and build your first smart contract.
+
+Module 2 – Blockchain Basics
+Learn the essentials of Ethereum, wallets, tokens, and smart contracts.
+Projects: Token faucet, Gas tracker UI, Wallet dashboard
+Solo Project: Build a basic token launchpad
+
+Module 3 – JavaScript + Solidity
+Understand how JS and Solidity work together for dApp development.
+Projects: Voting dApp, Lottery system, NFT minter
+Solo Project: Launch your first ERC-721 collection
+
+Module 4 – Smart Contract Security
+Dive into best practices, vulnerabilities, and secure patterns.
+
+Module 5 – Frontend Frameworks for Web3
+Build beautiful dApp frontends using Next.js, React, and Web3 libraries.
+Projects: DeFi dashboard, NFT marketplace UI
+
+Module 6 – Full-Stack dApps
+Learn how to connect smart contracts with real users via web frontends and backend APIs.
+Projects: DAO proposal system, On-chain blog
+Solo Project: Build a fully functional NFT minting site with metadata storage
+
+Module 7 – UI Design for Web3
+Design clean, accessible, and intuitive interfaces for blockchain apps.
+
+Module 8 – Working with Protocols
+Explore and integrate protocols like Chainlink, ENS, IPFS, and The Graph.
+
+Module 9 – Testing, Debugging & Deployment
+Master Hardhat, Foundry, testing frameworks, and automated deployment flows.
+
+Module 10 – Career Development
+Prepare your resume, portfolio, and GitHub to break into Web3 jobs.
+
+Career Path FAQs
+Do I need to study full-time?
+Nope. Our path is self-paced. Study daily, weekly, or at your own rhythm.
+
+Can I skip modules I already know?
+Sure, but we suggest completing challenges to confirm your understanding.
+You’ll need to complete all scrims to unlock your certificate.
+
+How do I get help?
+Join our Discord at https://web3learners.io/discord to ask questions, get unstuck, or just vibe with other devs.
+
+What happens when I finish the program?
+You’ll unlock your certificate and receive a Discord “Web3 Graduate” badge. Let the team know to activate it.
+
+Content update frequency?
+We frequently refresh our modules based on real-world feedback and industry shifts. Reach out if you have suggestions!
+
+Completed but progress isn’t 100% anymore?
+Email support@web3learners.io and we’ll restore your full progress badge.
+
+Still have questions?
+Join us on Discord or shoot us a message at support@web3learners.io.
+
+General Info
+Plans and Pricing:
+Check web3learners.io for region-specific pricing.
+
+Buy with confidence:
+
+30-day money-back guarantee
+
+Keep discount for life
+
+Cancel anytime
+
+Gifting Web3 Education:
+
+One-time payment
+
+No expiry
+
+30-day refund policy
+
+Full platform access
+
+Just send your recipient the redemption link!
+
+Community Highlights
+Weekly Discord Town Hall:
+Tuesdays at 5pm GMT / Midday EST. Ask anything, meet the team, and say hi to Pumpkin the coding cat.
+
+Scrimba-style Podcast
+Tune in weekly for stories from developers, DAOs, and founders who've made it in the Web3 space.
+
+Power Hours
+Work distraction-free with others. Hosted 4x daily in our Discord. Show up for a month—you’ll see the results.
